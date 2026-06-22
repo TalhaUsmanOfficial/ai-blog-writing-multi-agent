@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env
+.env
+.env.local
+
+# Virtual environment
+venv/
+env/
+myenv/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+
+# Images generated
+images/
+
+# Logs
+*.log
